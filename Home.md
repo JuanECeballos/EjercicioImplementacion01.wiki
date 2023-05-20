@@ -1,4 +1,4 @@
-Link Modelo conceptual "[https://app.genmymodel.com/api/projects/_-7bQQPBSEe2WPKO9eknDFA/diagrams/_-7bQQ_BSEe2WPKO9eknDFA/svg]"
+Link Modelo conceptual "[[ghg](https://app.genmymodel.com/api/projects/_-7bQQPBSEe2WPKO9eknDFA/diagrams/_-7bQQ_BSEe2WPKO9eknDFA/svg)](https://app.genmymodel.com/api/projects/_-7bQQPBSEe2WPKO9eknDFA/diagrams/_-7bQQ_BSEe2WPKO9eknDFA/svg)
 ## Glosario de terminos:
 * Clase: una plantilla que define las propiedades y comportamientos de un conjunto de objetos similares.
 * Atributo: una propiedad de una clase que describe una característica o estado de un objeto.
